@@ -2,7 +2,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from persistence import (
+from .persistence import (
     load_data,
     get_assistant_status,
     update_settings
