@@ -1,0 +1,21 @@
+
+{
+  "version": "2.1.0",
+  "assistant": {
+    "name": "JARVIS",
+    "wakeWord": "Hey JARVIS",
+    "status": "initializing"
+  },
+  "owner": {
+    "id": "owner",
+    "authentication": "pending"
+  },
+  "users": [],
+  "conversations": [],
+  "devices": [],
+  "settings": {
+    "theme": "blue-hud",
+    "voice": "deep",
+    "memoryEnabled": true
+  }
+}
